@@ -1,15 +1,15 @@
-<!-- ====================================================== -->
+<!-- ========================================================= -->
 
 <!-- SUNITH KUMAR MALEM | CLOUD & DEVOPS ENGINEER -->
 
-<!-- GitHub Profile: Sunith3210 -->
+<!-- GitHub Username: Sunith3210 -->
 
-<!-- ====================================================== -->
+<!-- ========================================================= -->
 
-<!-- HERO BANNER -->
+<!-- ================= HERO BANNER ================= -->
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,35:0F172A,70:075985,100:06B6D4&text=SUNITH%20KUMAR%20MALEM&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=CLOUD%20ENGINEERING%20%7C%20DEVOPS%20%7C%20AUTOMATION&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Sunith Kumar Malem Cloud and DevOps banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,35:0F172A,70:075985,100:06B6D4&text=SUNITH%20KUMAR%20MALEM&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=CLOUD%20ENGINEERING%20%7C%20DEVOPS%20%7C%20AUTOMATION&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Sunith Kumar Malem DevOps banner"/>
 </p>
 
 <h1 align="center">Hey there! I'm Sunith Kumar Malem 👋</h1>
@@ -17,7 +17,7 @@
 <h3 align="center">Cloud & DevOps Engineer | AWS ☁️ Azure | Automation 🚀</h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Profile!;Cloud+Infrastructure+%26+Automation;AWS+%7C+Microsoft+Azure;Docker+%7C+Kubernetes+%7C+Terraform;CI%2FCD+%7C+Monitoring+%7C+DevOps;Always+Learning+%2C+Always+Building+%F0%9F%9A%80" alt="Animated introduction"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=800&lines=Welcome+to+my+GitHub+Profile!;AWS+Cloud+Infrastructure;Microsoft+Azure+%26+DevOps;Docker+%7C+Kubernetes+%7C+Terraform;Jenkins+%7C+CI%2FCD+%7C+Automation;Building+Reliable+Cloud+Solutions+%F0%9F%9A%80" alt="Animated introduction"/>
 </p>
 
 <p align="center">
@@ -32,18 +32,20 @@
 
 I'm Sunith Kumar Malem, a Cloud & DevOps Engineer from India 🇮🇳 with 4–6 years of professional experience in the DevOps and Cloud ecosystem.
 
-I'm passionate about designing cloud infrastructure, automating software delivery, improving deployment workflows and building reliable systems.
+I specialize in cloud infrastructure, automation, CI/CD pipelines, containerization and infrastructure management.
 
-I enjoy turning complex infrastructure processes into simple, repeatable and automated solutions.
+I enjoy simplifying complex infrastructure processes, improving deployment workflows and building reliable cloud environments.
 
-What drives me
-☁️ Cloud Infrastructure & Architecture
+What I Work With
+☁️ AWS Cloud Infrastructure
+🔵 Microsoft Azure
 ⚙️ CI/CD Pipeline Automation
-🐳 Containerization & Orchestration
+🐳 Docker & Containerization
+☸️ Kubernetes
 🏗️ Infrastructure as Code
+🔐 Cloud Security & IAM
 📊 Monitoring & Observability
-🔧 Configuration Management
-🐧 Linux Administration & Scripting
+🐧 Linux & Bash Scripting
 
 <br clear="right"/>
 
@@ -53,53 +55,86 @@ What drives me
 <b>💡 IMPROVE CONTINUOUSLY.</b>
 </p>
 
-☁️ Cloud Engineering
+☁️ Cloud Platforms
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=aws,azure&theme=dark" alt="AWS and Azure icons"/>
+<img src="https://skillicons.dev/icons?i=aws,azure&theme=dark" alt="AWS and Azure"/>
 </p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
+
 <h3 align="center">🟠 Amazon Web Services</h3>
+
 <p align="center">
 <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS"/>
 </p>
-- Cloud infrastructure<br/>
-- Compute and storage<br/>
-- Networking fundamentals<br/>
-- IAM and access management<br/>
-- Infrastructure automation<br/>
-- Cloud operations
+
+Cloud Computing Fundamentals
+Amazon EC2
+Amazon VPC
+AWS IAM
+Amazon S3
+Amazon Route 53
+Amazon CloudFront
+AWS Certificate Manager
+Amazon CloudWatch
+AWS CloudTrail
+AWS Auto Scaling
+Elastic Load Balancing
+Amazon RDS
+AWS Lambda
+Amazon API Gateway
+AWS KMS
+Amazon SQS
+Amazon MQ
+AWS Secrets Manager
+AWS WAF
+Systems Manager Parameter Store
+
 </td>
 <td width="50%" valign="top">
+
 <h3 align="center">🔵 Microsoft Azure</h3>
+
 <p align="center">
-<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure"/>
+<img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure"/>
 </p>
-- Azure infrastructure<br/>
-- Virtual networking<br/>
-- Compute and storage<br/>
-- Identity and access management<br/>
-- Azure DevOps<br/>
-- Cloud operations
+
+Azure Cloud Platform
+Azure Infrastructure
+Azure Networking
+Azure Compute & Storage
+Identity & Access Management
+Azure DevOps
+Cloud Operations
+
 </td>
 </tr>
 </table>
 
 ⚡ Technology Arsenal
-🔄 DevOps & CI/CD
+🐧 01. Operating Systems & Fundamentals
 
 <p>
-<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-<img src="https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab CI"/>
-<img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+<img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
+<img src="https://img.shields.io/badge/Client--Server-Architecture-2563EB?style=for-the-badge" alt="Client server architecture"/>
 </p>
 
-🐳 Containers & Orchestration
+🔄 02. Version Control & CI/CD
+
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+<img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps"/>
+</p>
+
+🐳 03. Containers & Orchestration
 
 <p>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
@@ -107,48 +142,26 @@ What drives me
 <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm"/>
 </p>
 
-🏗️ Infrastructure as Code
+🏗️ 04. Infrastructure as Code
 
 <p>
 <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"/>
 <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible"/>
-<img src="https://img.shields.io/badge/Chef-F09820?style=for-the-badge&logo=chef&logoColor=white" alt="Chef"/>
 </p>
 
-📊 Monitoring & Observability
+📊 05. Monitoring & Observability
 
 <p>
+<img src="https://img.shields.io/badge/CloudWatch-FF9900?style=for-the-badge&logo=amazoncloudwatch&logoColor=white" alt="CloudWatch"/>
+<img src="https://img.shields.io/badge/CloudTrail-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="CloudTrail"/>
 <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus"/>
 <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana"/>
-<img src="https://img.shields.io/badge/SonarQube-126ED3?style=for-the-badge&logo=sonarqube&logoColor=white" alt="SonarQube"/>
-</p>
-
-💻 Programming & Scripting
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
-<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go"/>
-<img src="https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white" alt="YAML"/>
-<img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON"/>
-</p>
-
-🐧 Operating Systems & Databases
-
-<p>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-<img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
-<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
 </p>
 
 🧩 My Developer Toolkit
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,terraform,ansible,jenkins,githubactions,gitlab,linux,bash,python,go,prometheus,grafana,helm,git,github,mysql,postgres,mongodb,redis,nginx&perline=8&theme=dark" alt="Cloud and DevOps technology toolkit"/>
+<img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,terraform,ansible,jenkins,githubactions,linux,bash,python,go,prometheus,grafana,helm,git,github,nginx,mysql,postgres,mongodb,redis&perline=8&theme=dark" alt="DevOps developer toolkit"/>
 </p>
 
 🏗️ DevOps Engineering Lifecycle
@@ -156,6 +169,8 @@ What drives me
 <p align="center">
 <b>FROM CODE TO CLOUD — AUTOMATION AT EVERY STAGE</b>
 </p>
+
+IMPORTANT: The opening and closing backticks below must be on separate lines. Do not add an ID or any other text after mermaid.
 
 mermaid
 flowchart TD
@@ -182,28 +197,32 @@ flowchart TD
 
 Turning engineering knowledge into practical solutions.
 
-My project roadmap focuses on hands-on Cloud and DevOps implementations.
+My portfolio roadmap focuses on hands-on Cloud and DevOps implementations.
 
 Project	Technologies	Status
+AWS Three-Tier Architecture	EC2, VPC, ALB, RDS	📌 Planned
 AWS Infrastructure Automation	AWS, Terraform	📌 Planned
-Azure Infrastructure Automation	Azure, Terraform	📌 Planned
+AWS Serverless Application	Lambda, API Gateway, S3	📌 Planned
 CI/CD Pipeline Automation	Jenkins, Docker	📌 Planned
 Kubernetes Deployment	Kubernetes, Helm	📌 Planned
-Monitoring & Observability	Prometheus, Grafana	📌 Planned
-GitOps Deployment Workflow	Argo CD, Kubernetes	📌 Planned
+Monitoring Platform	CloudWatch, Prometheus, Grafana	📌 Planned
+Azure Infrastructure Automation	Azure, Terraform	📌 Planned
 🔭 Engineering Roadmap
 Build reusable AWS Terraform modules.
-Provision Azure infrastructure using Terraform.
-Implement Jenkins CI/CD pipelines.
-Deploy applications using Kubernetes and Helm.
-Configure Prometheus and Grafana monitoring.
-Implement GitOps workflows using Argo CD.
-Document architecture, deployment and troubleshooting.
+Deploy a highly available AWS architecture.
+Configure VPC, subnets, security groups and IAM.
+Automate infrastructure provisioning.
+Build Jenkins CI/CD pipelines.
+Containerize applications using Docker.
+Deploy applications using Kubernetes.
+Configure CloudWatch monitoring and alerts.
+Build Prometheus and Grafana dashboards.
+Explore Azure infrastructure automation.
 📊 GitHub Analytics
 
 <p align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sunith3210&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="Sunith GitHub statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sunith3210&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top programming languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sunith3210&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sunith3210&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
 </p>
 
 <p align="center">
@@ -213,7 +232,7 @@ Document architecture, deployment and troubleshooting.
 📈 GitHub Contribution Activity
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sunith3210&bg_color=0D1117&color=38BDF8&line=06B6D4&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sunith3210&bg_color=0D1117&color=38BDF8&line=06B6D4&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity"/>
 </p>
 
 🐍 Contribution Universe
@@ -225,15 +244,15 @@ Document architecture, deployment and troubleshooting.
 🤝 Let's Connect
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Open+to+Cloud+%26+DevOps+Collaboration;Let's+Build+Something+Amazing+Together!;Connect+%7C+Collaborate+%7C+Innovate+%F0%9F%9A%80" alt="Let's connect animation"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Open+to+Cloud+%26+DevOps+Collaboration;Let's+Build+Something+Amazing+Together!;Connect+%7C+Collaborate+%7C+Innovate+%F0%9F%9A%80" alt="Connection animation"/>
 </p>
 
 <p align="center">
 <a href="https://github.com/Sunith3210">
-<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow me on GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 <a href="https://github.com/Sunith3210?tab=repositories">
-<img src="https://img.shields.io/badge/Repositories-Explore-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
+<img src="https://img.shields.io/badge/Repositories-Explore-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
 </a>
 </p>
 
@@ -244,17 +263,17 @@ Document architecture, deployment and troubleshooting.
 💭 Engineering Mindset
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=3500&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Think+in+Systems.;Automate+the+Repetitive.;Build+for+Reliability.;Learn+Something+Every+Day." alt="Engineering philosophy"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=3500&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Think+in+Systems.;Automate+the+Repetitive.;Build+for+Reliability.;Learn+Something+Every+Day." alt="Engineering mindset"/>
 </p>
 
 <p align="center">
 <i>"Simplify everything you build. Empower everyone you teach."</i>
 </p>
 
-<!-- FOOTER -->
+<!-- ================= FOOTER ================= -->
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,45:0369A1,100:020617&height=150&section=footer" width="100%" alt="Profile footer banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,45:0369A1,100:020617&height=150&section=footer" width="100%" alt="Profile footer"/>
 </p>
 
 <p align="center">
